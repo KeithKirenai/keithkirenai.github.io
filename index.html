@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keith Kirenai - Projects</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--fg:#c8c8c8;--accent:#7aa2f7;--muted:#565f89;--border:#1a1a2e;--card:#0f0f1a}
+body{font-family:monospace;background:var(--bg);color:var(--fg);line-height:1.6;min-height:100vh}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+::selection{background:var(--accent);color:var(--bg)}
+.container{max-width:680px;margin:0 auto;padding:2rem 1.5rem}
+header{border-bottom:1px solid var(--border);padding-bottom:1.5rem;margin-bottom:2rem}
+header h1{font-size:1.1rem;font-weight:400;color:var(--fg)}
+header h1 span{color:var(--accent)}
+header p{color:var(--muted);font-size:.8rem;margin-top:.3rem}
+.meta{color:var(--muted);font-size:.75rem;margin-top:.5rem}
+.meta a{color:var(--muted)}.meta a:hover{color:var(--accent)}
+hr{border:none;border-top:1px solid var(--border);margin:1.5rem 0}
+h2{font-size:.85rem;font-weight:400;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:1rem}
+.project{padding:1rem 0;border-bottom:1px solid var(--border)}
+.project:last-child{border-bottom:none}
+.project-name{font-size:1rem;color:var(--accent)}
+.project-name a{color:inherit}
+.project-desc{font-size:.82rem;color:var(--muted);margin-top:.25rem}
+.project-meta{font-size:.7rem;color:var(--muted);margin-top:.35rem}
+.project-meta .lang{color:var(--fg);font-weight:600}
+.project-meta .fork{color:#bb9af7;font-style:italic}
+.project-meta .stars{color:#e0af68}
+.updates{margin-top:2rem}
+.update{padding:.6rem 0;border-bottom:1px dashed var(--border);font-size:.8rem}
+.update:last-child{border-bottom:none}
+.update-date{color:var(--muted);font-size:.7rem}
+.update-text{margin-top:.1rem}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);font-size:.7rem;color:var(--muted);text-align:center}
+@media(max-width:480px){.container{padding:1.2rem 1rem}header h1{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1><span>~/keith</span> cat portfolio.txt</h1>
+    <p>Developer. Systems, games, and low-level things.</p>
+    <div class="meta">
+      <a href="https://github.com/KeithKirenai">github</a> &middot; 12 repos &middot; 5 followers
+    </div>
+  </header>
+
+  <h2>Projects</h2>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/pewtopia">pewtopia</a></div>
+    <div class="project-desc">Game project built with Godot.</div>
+    <div class="project-meta"><span class="lang">GDScript</span> &middot; updated Jul 19</div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/minimaid">minimaid</a></div>
+    <div class="project-desc">Python utility.</div>
+    <div class="project-meta"><span class="lang">Python</span> &middot; updated Jul 19</div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/horrorgame">horrorgame</a></div>
+    <div class="project-desc">Horror game built with Godot.</div>
+    <div class="project-meta"><span class="lang">GDScript</span> &middot; updated Jun 22 &middot; <span class="stars">&#9733; 1</span></div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/systemd-readahead-debian">systemd-readahead-debian</a></div>
+    <div class="project-desc">Readahead service for Debian/systemd.</div>
+    <div class="project-meta"><span class="lang">Shell</span> &middot; updated Jul 19</div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/xenia-canary-kinect">xenia-canary-kinect</a></div>
+    <div class="project-desc">Xbox 360 Emulator Research Project &mdash; Kinect support fork for Xenia Canary.</div>
+    <div class="project-meta"><span class="lang">C++</span> &middot; <span class="fork">fork</span> &middot; updated Jul 14</div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/preheat-linux">preheat-linux</a></div>
+    <div class="project-desc">Adaptive Linux readahead daemon that reduces cold-start times by 30&ndash;60%.</div>
+    <div class="project-meta"><span class="fork">fork</span> &middot; updated Jul 14</div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/JoyRideRecomp">JoyRideRecomp</a></div>
+    <div class="project-desc">An unofficial PC port of Joy Ride Turbo.</div>
+    <div class="project-meta"><span class="fork">fork</span> &middot; MIT License</div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/LSFG-Android-Application">LSFG-Android-Application</a></div>
+    <div class="project-desc">LSFG Android Application.</div>
+    <div class="project-meta"><span class="fork">fork</span></div>
+  </div>
+
+  <div class="project">
+    <div class="project-name"><a href="https://github.com/KeithKirenai/keithkirenai.github.io">keithkirenai.github.io</a></div>
+    <div class="project-desc">This page. You are here.</div>
+    <div class="project-meta">updated Jul 19</div>
+  </div>
+
+  <div class="updates">
+    <h2>Recent Activity</h2>
+    <div class="update">
+      <div class="update-date">Jul 19 2026</div>
+      <div class="update-text">Created <a href="https://github.com/KeithKirenai/systemd-readahead-debian">systemd-readahead-debian</a>, <a href="https://github.com/KeithKirenai/minimaid">minimaid</a>, and this site.</div>
+    </div>
+    <div class="update">
+      <div class="update-date">Jul 14 2026</div>
+      <div class="update-text">Forked <a href="https://github.com/KeithKirenai/xenia-canary-kinect">xenia-canary-kinect</a> and <a href="https://github.com/KeithKirenai/preheat-linux">preheat-linux</a>.</div>
+    </div>
+    <div class="update">
+      <div class="update-date">Jul 11 2026</div>
+      <div class="update-text">Forked <a href="https://github.com/KeithKirenai/JoyRideRecomp">JoyRideRecomp</a> and <a href="https://github.com/KeithKirenai/xenia-canary-kinect">xenia-canary-kinect</a>.</div>
+    </div>
+    <div class="update">
+      <div class="update-date">Jun 26 2026</div>
+      <div class="update-text">Started <a href="https://github.com/KeithKirenai/pewtopia">pewtopia</a>.</div>
+    </div>
+    <div class="update">
+      <div class="update-date">Jun 17 2026</div>
+      <div class="update-text">Started <a href="https://github.com/KeithKirenai/horrorgame">horrorgame</a>.</div>
+    </div>
+  </div>
+
+  <footer>
+    built with zero dependencies &middot; &lt; 3kb &middot; last updated Jul 2026
+  </footer>
+</div>
+</body>
+</html>
